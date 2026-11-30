@@ -1,6 +1,24 @@
 [
  {
   "fonte": "OpenAI",
+  "titulo": "Netomi unlocks the agentic web for the enterprise",
+  "link": "https://openai.com/business/customer-stories/netomi-2026",
+  "visto_em": "2026-11-30T23:01+00:00"
+ },
+ {
+  "fonte": "Google",
+  "titulo": "How agents are reshaping software engineering",
+  "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+  "visto_em": "2026-11-30T23:01+00:00"
+ },
+ {
+  "fonte": "Google",
+  "titulo": "We're rolling out a new model training control for Search Services History.",
+  "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+  "visto_em": "2026-11-30T23:01+00:00"
+ },
+ {
+  "fonte": "OpenAI",
   "titulo": "GPT-6 models demonstrate intrinsic protein-design capabilities",
   "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
   "visto_em": "2026-11-25T07:24+00:00"
@@ -34,11 +52,5 @@
   "titulo": "Introducing Muse in the UK: A Personal AI Agent You Control",
   "link": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
   "visto_em": "2026-11-24T08:49+00:00"
- },
- {
-  "fonte": "Google DeepMind",
-  "titulo": "Finding faster quantum algorithms with agents and formal verification",
-  "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-  "visto_em": "2026-11-23T21:50+00:00"
  }
 ]
