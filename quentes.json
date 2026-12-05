@@ -1,5 +1,11 @@
 [
  {
+  "fonte": "OpenAI",
+  "titulo": "Sierra completes 3 months of work in 2 days with Codex",
+  "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+  "visto_em": "2026-12-05T06:29+00:00"
+ },
+ {
   "fonte": "Google",
   "titulo": "Introducing mid-conversation instructions in the Gemini API",
   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
