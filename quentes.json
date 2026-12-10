@@ -1,6 +1,18 @@
 [
  {
   "fonte": "OpenAI",
+  "titulo": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+  "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+  "visto_em": "2026-12-10T00:29+00:00"
+ },
+ {
+  "fonte": "Google",
+  "titulo": "Try your Google AI Ultra plan in eligible coding agents",
+  "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+  "visto_em": "2026-12-10T00:29+00:00"
+ },
+ {
+  "fonte": "OpenAI",
   "titulo": "Perplexity builds and secures AI search with Codex and Daybreak",
   "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
   "visto_em": "2026-12-08T21:39+00:00"
@@ -40,17 +52,5 @@
   "titulo": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
   "link": "https://openai.com/index/expanding-our-salesforce-partnership",
   "visto_em": "2026-12-03T12:11+00:00"
- },
- {
-  "fonte": "OpenAI",
-  "titulo": "Bringing dots to more people in ChatGPT",
-  "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-  "visto_em": "2026-12-02T20:31+00:00"
- },
- {
-  "fonte": "Google DeepMind",
-  "titulo": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-  "link": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-  "visto_em": "2026-12-02T20:31+00:00"
  }
 ]
