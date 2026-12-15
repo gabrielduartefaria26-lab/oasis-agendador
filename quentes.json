@@ -1,6 +1,30 @@
 [
  {
   "fonte": "OpenAI",
+  "titulo": "Meet Skydive",
+  "link": "https://openai.com/index/meet-skydive",
+  "visto_em": "2026-12-15T07:13+00:00"
+ },
+ {
+  "fonte": "OpenAI",
+  "titulo": "How teams across MIXI build software with Codex",
+  "link": "https://openai.com/business/customer-stories/mixi-codex",
+  "visto_em": "2026-12-15T07:13+00:00"
+ },
+ {
+  "fonte": "OpenAI",
+  "titulo": "At CodeRabbit, a designer turns ideas into software with Codex",
+  "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+  "visto_em": "2026-12-15T07:13+00:00"
+ },
+ {
+  "fonte": "OpenAI",
+  "titulo": "Ollive AI keeps agents in check with the Decisions API and Codex",
+  "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+  "visto_em": "2026-12-15T07:13+00:00"
+ },
+ {
+  "fonte": "OpenAI",
   "titulo": "Introducing GPT‑6.3 Astra",
   "link": "https://openai.com/index/introducing-gpt-6-3-astra",
   "visto_em": "2026-12-12T02:58+00:00"
@@ -28,11 +52,5 @@
   "titulo": "Perplexity builds and secures AI search with Codex and Daybreak",
   "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
   "visto_em": "2026-12-08T21:39+00:00"
- },
- {
-  "fonte": "Meta",
-  "titulo": "Meet Muse: Your Personal AI Agent, Now in the EU",
-  "link": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
-  "visto_em": "2026-12-07T23:28+00:00"
  }
 ]
