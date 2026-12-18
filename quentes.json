@@ -1,5 +1,29 @@
 [
  {
+  "fonte": "OpenAI",
+  "titulo": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+  "link": "https://openai.com/index/human-oversight-of-ai-research",
+  "visto_em": "2026-12-18T21:28+00:00"
+ },
+ {
+  "fonte": "OpenAI",
+  "titulo": "How we built Intelligent UI in ChatGPT",
+  "link": "https://openai.com/index/how-we-built-intelligent-ui",
+  "visto_em": "2026-12-18T21:28+00:00"
+ },
+ {
+  "fonte": "OpenAI",
+  "titulo": "Introducing GPT-Live-1.2 with full-duplex video",
+  "link": "https://openai.com/index/introducing-gpt-live-1-2",
+  "visto_em": "2026-12-18T21:28+00:00"
+ },
+ {
+  "fonte": "Google",
+  "titulo": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+  "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+  "visto_em": "2026-12-18T21:28+00:00"
+ },
+ {
   "fonte": "Google",
   "titulo": "Advancing frontier cyber defense with Gemini Titanium",
   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
