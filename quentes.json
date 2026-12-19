@@ -1,6 +1,24 @@
 [
  {
   "fonte": "OpenAI",
+  "titulo": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+  "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+  "visto_em": "2026-12-19T04:13+00:00"
+ },
+ {
+  "fonte": "Google DeepMind",
+  "titulo": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+  "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+  "visto_em": "2026-12-19T04:13+00:00"
+ },
+ {
+  "fonte": "Google DeepMind",
+  "titulo": "Introducing Gemini Helium",
+  "link": "https://deepmind.google/blog/introducing-gemini-helium/",
+  "visto_em": "2026-12-19T04:13+00:00"
+ },
+ {
+  "fonte": "OpenAI",
   "titulo": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
   "link": "https://openai.com/index/human-oversight-of-ai-research",
   "visto_em": "2026-12-18T21:28+00:00"
@@ -88,17 +106,5 @@
   "titulo": "Ollive AI keeps agents in check with the Decisions API and Codex",
   "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
   "visto_em": "2026-12-15T07:13+00:00"
- },
- {
-  "fonte": "OpenAI",
-  "titulo": "Introducing GPT‑6.3 Astra",
-  "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-  "visto_em": "2026-12-12T02:58+00:00"
- },
- {
-  "fonte": "OpenAI",
-  "titulo": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-  "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-  "visto_em": "2026-12-12T02:58+00:00"
  }
 ]
